@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is AI?",
+    "answer": "AI (Artificial Intelligence) is the simulation of human intelligence processes by machines, especially computer systems."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its readability and broad ecosystem."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a subset of AI that focuses on building systems that learn from data to make predictions or decisions."
+  },
+  {
+    "question": "What are your working hours?",
+    "answer": "Our support team is available Monday to Friday, 9am to 5pm (local time)."
+  },
+  {
+    "question": "How can I contact support?",
+    "answer": "You can contact support by emailing support@example.com or calling +1-800-555-0123."
+  }
+]
